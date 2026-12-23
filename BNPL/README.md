@@ -39,5 +39,5 @@ Bộ dữ liệu `Buy_Now_Pay_Later_BNPL_CreditRisk_Dataset.csv` (nguồn Kaggle
 
 1. Khởi tạo môi trường lập trình Python và cài đặt các thư viện: `pandas`, `numpy`, `matplotlib`, `seaborn`.
 2. Tải file dữ liệu `Buy_Now_Pay_Later_BNPL_CreditRisk_Dataset.csv` và lưu vào cùng thư mục với notebook.
-3. Mở lần lượt file `Prepro_Visualize_ModelPlan.ipynb` và `BuildModel_Evaluation`thông qua Jupyter Notebook hoặc Google Colab.
+3. Mở lần lượt file `Prepro_Visualize_ModelPlan.ipynb` và `BuildModel_Evaluation.ipynb`thông qua Jupyter Notebook hoặc Google Colab.
 4. Chạy từng ô lệnh (cell) để xem chi tiết quá trình tiền xử lý, các biểu đồ trực quan hóa rủi ro và phần trình bày về lộ trình xây dựng mô hình ở cuối file.
